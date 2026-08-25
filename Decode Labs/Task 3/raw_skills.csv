@@ -1,0 +1,15 @@
+role,skills
+Data Scientist,Python;SQL;Machine Learning;Statistics;Data Analysis;Pandas
+Data Engineer,Python;SQL;Spark;ETL;Cloud;Airflow
+Machine Learning Engineer,Python;Machine Learning;TensorFlow;Cloud;Docker;MLOps
+DevOps Engineer,AWS;Docker;Kubernetes;CI/CD;Linux;Automation
+Cloud Architect,Cloud;AWS;Azure;Networking;Security;Automation
+Backend Developer,Java;Python;SQL;APIs;Git;Microservices
+Frontend Developer,JavaScript;React;HTML;CSS;UI Design;Git
+Full Stack Developer,JavaScript;Python;React;SQL;APIs;Git
+Mobile Developer,Kotlin;Swift;Java;APIs;UI Design;Git
+QA Engineer,Testing;Automation;Python;Selenium;CI/CD;Git
+Cybersecurity Analyst,Security;Networking;Linux;Python;Risk Analysis;Cloud
+Product Manager,Communication;Data Analysis;Roadmapping;Agile;Statistics;UI Design
+UI/UX Designer,UI Design;Figma;User Research;Prototyping;CSS;Communication
+Database Administrator,SQL;Database Design;Linux;Backup;Security;Cloud
